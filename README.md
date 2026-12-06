@@ -68,9 +68,6 @@ data-heavy forms and tables · SEO-friendly Next.js pages · code review and sta
 
 The code is private, and I'm happy to walk through it in an interview.
 
-- 👗 **GardırAPP**: A neighbourhood-scale second-hand clothing marketplace, built as a PWA.
-  Phone sign-in, location-based showcase, moderated listings, and buyers and sellers agree without sharing phone numbers.
-  *Next.js 16 · React 19 · TypeScript · Firebase · Vitest with emulator-backed integration tests · domain glossary and ADRs*
 - 🌱 **From the Ashes**: A pixel-art incremental game where you regrow a burned forest with rain and sun.
   Skill trees, a weather and soil simulation, wildlife and 10 languages including CJK.
   *Godot 4.7 · GDScript · 360+ commits · automated logic tests*

@@ -8,7 +8,7 @@ across **fintech, e-commerce, streaming, energy trading and consumer platforms**
 
 📍 Istanbul, Turkey · 💼 **Open to Senior Frontend Engineer roles**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-serkanozturk.dev-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.serkanozturk.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-serkanozturk.dev-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.serkanozturk.dev/?utm_source=github&utm_medium=profile_readme)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Serkan%20%C3%96zt%C3%BCrk-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/serkan-ozturk-6248a5123/)
 [![Email](https://img.shields.io/badge/Email-serkan--ozturk%40outlook.com-0078D4?style=for-the-badge)](mailto:serkan-ozturk@outlook.com)
 

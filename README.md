@@ -61,3 +61,4 @@ data-heavy forms and tables · SEO-friendly Next.js pages · code review and sta
 | 🌐 [**Portfolio**](https://www.serkanozturk.dev) | Live portfolio built with Next.js 16, React 19, TypeScript, Tailwind CSS 4 and Framer Motion. |
 | 🤖 [**ai-team**](https://github.com/SerkanOzturk92/ai-team) | Turns the AI subscriptions you already have (Claude Code, Antigravity) into one multi-model agent team. A leader plans, picks the best model per task, and agents work in parallel in their own git worktrees with a shared memo and shared skills. |
 | 🧭 [**model-router**](https://github.com/SerkanOzturk92/model-router) | Capability-based model and tool router for software engineering and video production. LLMs decide, FFmpeg edits. |
+| 🌱 [**From the Ashes**](https://mrdecom.itch.io/from-the-ashes) | Playable demo of a cozy pixel-art incremental game about restoring a burned forest. Play it on itch.io; source code is private. |

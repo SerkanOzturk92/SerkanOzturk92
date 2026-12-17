@@ -8,7 +8,7 @@ across **fintech, e-commerce, streaming, energy trading and consumer platforms**
 
 📍 Istanbul, Turkey · 💼 **Open to Senior Frontend Engineer roles**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-serkanozturk.dev-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.serkanozturk.dev/?utm_source=github&utm_medium=profile_readme)
+[![Portfolio](https://img.shields.io/badge/Portfolio-serkanozturk.dev-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.serkanozturk.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Serkan%20%C3%96zt%C3%BCrk-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/serkan-ozturk-6248a5123/)
 [![Email](https://img.shields.io/badge/Email-serkan--ozturk%40outlook.com-0078D4?style=for-the-badge)](mailto:serkan-ozturk@outlook.com)
 
@@ -32,7 +32,6 @@ across **fintech, e-commerce, streaming, energy trading and consumer platforms**
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white)
 
 **What I'm good at:** new project architecture · reusable component systems · real-time UIs with WebSocket ·
 data-heavy forms and tables · SEO-friendly Next.js pages · code review and standards · unit testing
@@ -55,22 +54,10 @@ data-heavy forms and tables · SEO-friendly Next.js pages · code review and sta
 
 ---
 
-## 🚀 Projects
-
-### Open source
+## 🚀 Selected projects
 
 | Project | What it is |
 | --- | --- |
+| 🌐 [**Portfolio**](https://www.serkanozturk.dev) | Live portfolio built with Next.js 16, React 19, TypeScript, Tailwind CSS 4 and Framer Motion. |
 | 🤖 [**ai-team**](https://github.com/SerkanOzturk92/ai-team) | Turns the AI subscriptions you already have (Claude Code, Antigravity) into one multi-model agent team. A leader plans, picks the best model per task, and agents work in parallel in their own git worktrees with a shared memo and shared skills. |
 | 🧭 [**model-router**](https://github.com/SerkanOzturk92/model-router) | Capability-based model and tool router for software engineering and video production. LLMs decide, FFmpeg edits. |
-
-### In private repositories
-
-The code is private, and I'm happy to walk through it in an interview.
-
-- 🌱 **From the Ashes**: A pixel-art incremental game where you regrow a burned forest with rain and sun.
-  Skill trees, a weather and soil simulation, wildlife and 10 languages including CJK.
-  *Godot 4.7 · GDScript · 360+ commits · automated logic tests*
-- 🎬 **Video production automation**: Claude Code skills that turn raw gameplay recordings into finished YouTube videos and Shorts:
-  GPU transcription, cuts placed between sentences, loudness normalisation, chapters and scheduled uploads.
-  *Python · FFmpeg · Whisper · Claude Code*
